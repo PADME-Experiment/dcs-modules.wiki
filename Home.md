@@ -3,7 +3,7 @@ Welcome to the dcs-modules wiki!
 Independent modules for DCS data collection (mostly by F. Ferrarotto and G. Georgiev)
 This is a branch for all new modules for DCS starting from Georgi Georgiev Code
 
-- All Documentation for the new modules will be in the docs folder inside modules-dcs-info
+- All Documentation for the new modules will be in the docs folder inside padme-dcs-module-info
 - All module sources will be in the kernel folder
 
 The DCS architecture and general structure are shown here : [DCS general structure](https://github.com/PADME-Experiment/dcs-modules/wiki/DCS-general-structure)
