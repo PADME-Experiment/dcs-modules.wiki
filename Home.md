@@ -8,7 +8,7 @@ This is a branch for all new modules for DCS starting from Georgi Georgiev Code
 
 The DCS architecture and general structure are shown here : [DCS general structure](https://github.com/PADME-Experiment/dcs-modules/wiki/DCS-general-structure)
 
-Links to documentation from CAEN  HV and Crates: [CAEN documentations](https://github.com/PADME-Experiment/dcs-modules/wiki/Links-to-documentation-of-modules-for-CAEN-units-(HV,-crates)
+[Links to documentation of modules for CAEN units (HV, crates)](https://github.com/PADME-Experiment/dcs-modules/wiki/Links-to-documentation-of-modules-for-CAEN-units-(HV,-crates)
 
 
 README.md (END)
