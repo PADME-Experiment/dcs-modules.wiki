@@ -1,21 +1,13 @@
 Welcome to the dcs-modules wiki!
 # dcs-modules
 Independent modules for DCS data collection (mostly by F. Ferrarotto and G. Georgiev)
-
-##[dcs-modules] This is a brach for all new modules for DCS starting from Georgi Georgiev Code
+This is a branch for all new modules for DCS starting from Georgi Georgiev Code
 
 - All Documentation for the new modules will be in the docs folder
 - All module sources will be in the kernel folder
 
-### [PADME flow chart](http://www.lnf.infn.it/~georgiev/padme-flowchart.svg)
-[svg](http://www.lnf.infn.it/~georgiev/padme-flowchart.svg) [png](http://www.lnf.infn.it/~georgiev/padme-flowchart.png)
-
-### [PADME kernel - Documentation](https://github.com/PADME-Experiment/padme-dcs/blob/georgievgeorgi-patch-1/kernel/README.md)
-[svg](http://www.lnf.infn.it/~georgiev/padme-kernel.svg) [png](http://www.lnf.infn.it/~georgiev/padme-kernel.png)
-
---------------------------------------
-
-![img](http://www.lnf.infn.it/~georgiev/padme-basic.png)
+The DCS architecture and general structure are shown here : [DCS general structure]
+-------------------------------------
 
 
 ### Some CAEN links related to HV power supplies:
