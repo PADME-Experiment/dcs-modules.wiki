@@ -11,5 +11,3 @@ The DCS architecture and general structure are shown here : [DCS general structu
 [Links to documentation of modules for CAEN units (HV, crates)](https://github.com/PADME-Experiment/dcs-modules/wiki/Links-to-documentation-of-modules-for-CAEN-units-:-HV,-crates)
 
 
-README.md (END)
-
